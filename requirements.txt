@@ -1,0 +1,19 @@
+# Requirements for twitterAnalysis.py
+# Install with:  pip install -r requirements.txt
+#
+# The spaCy English model is downloaded separately so it matches your
+# installed spaCy version:
+#   python -m spacy download en_core_web_trf
+# (The script falls back to en_core_web_lg / md / sm if trf isn't installed.)
+
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+scipy>=1.10
+scikit-learn>=1.3
+vaderSentiment>=3.3.2
+spacy[transformers]>=3.7,<4.0
+
+# Optional: correct right-to-left shaping of Arabic/Hebrew hashtags in charts
+# arabic-reshaper
+# python-bidi
